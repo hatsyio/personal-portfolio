@@ -26,7 +26,7 @@ function ContactTile({ href, label, Icon, external }: Readonly<(typeof channels)
 
 export function Contact() {
   return (
-    <section id="contact" className="px-6 py-[var(--space-2xl)]">
+    <section id="contact" className="scroll-mt-[var(--space-xl)] px-6 py-[var(--space-2xl)]">
       <div className="mx-auto w-full max-w-[58ch]">
         <p className={`${sectionLabelClass} mb-[var(--space-lg)]`} style={sectionLabelStyle}>
           Contact
