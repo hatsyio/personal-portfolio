@@ -1,7 +1,7 @@
 import { Github, Linkedin, Mail, Twitter } from './Icons'
 
 const channels = [
-  { href: 'mailto:contact@joseppascual.com', label: 'Email', Icon: Mail, external: false },
+  { href: 'mailto:joseppascualbadia@gmail.com', label: 'Email', Icon: Mail, external: false },
   { href: 'https://github.com/hatsyio', label: 'GitHub', Icon: Github, external: true },
   { href: 'https://x.com/hatsyio', label: 'X', Icon: Twitter, external: true },
   { href: 'https://www.linkedin.com/in/josep-pascual-badia-14a199a2/', label: 'LinkedIn', Icon: Linkedin, external: true },
