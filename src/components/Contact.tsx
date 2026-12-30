@@ -4,7 +4,7 @@ const channels = [
   { href: 'mailto:joseppascualbadia@gmail.com', label: 'Email', Icon: Mail, external: false },
   { href: 'https://github.com/hatsyio', label: 'GitHub', Icon: Github, external: true },
   { href: 'https://x.com/hatsyio', label: 'X', Icon: Twitter, external: true },
-  { href: 'https://www.linkedin.com/in/josep-pascual-badia-14a199a2/', label: 'LinkedIn', Icon: Linkedin, external: true },
+  { href: 'https://www.linkedin.com/in/josep-pascual-badia-123219441/', label: 'LinkedIn', Icon: Linkedin, external: true },
 ]
 
 const sectionLabelClass = 'text-xs font-semibold uppercase text-primary'
