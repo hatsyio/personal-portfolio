@@ -39,13 +39,20 @@ export function Hero() {
         />
 
         <h1 className="hero-reveal font-display text-[clamp(2.3rem,8vw,5.5rem)] leading-[1.02] font-extrabold tracking-tight text-balance uppercase">
-          Practical idealist, occasional coder.
+          Software engineer.
         </h1>
 
         <p className="mt-[var(--space-lg)] max-w-[60ch] text-lg leading-[1.65] text-muted-foreground">
-          I build things, chase good games, and I&rsquo;m always up for trying the next dish worth
-          crossing town for.
+          I build web apps and automations, from interactive maps to tools that simplify everyday
+          tasks. I&rsquo;m open to paid projects and to building new products with collaborators.
         </p>
+
+        <a
+          href="#contact"
+          className="mt-[var(--space-lg)] inline-flex min-h-[44px] items-center rounded-[var(--radius)] bg-primary px-[var(--space-md)] font-semibold text-primary-foreground hover:bg-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+        >
+          Work with me
+        </a>
       </div>
     </section>
   )
